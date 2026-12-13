@@ -1,0 +1,335 @@
+/* ==========================================================================
+   MiniProposal — css/paper.css
+   Khusus Tampilan Lembar Kertas A4: Editor Quill, Cover Depan & Belakang,
+   serta Halaman Daftar Isi (TOC) Editable.
+   ========================================================================== */
+
+/* ---------- 1. A4 PAPER BASE ---------- */
+.paper-zoom-wrap {
+  transform-origin: top center;
+  transition: transform 0.18s ease;
+}
+
+.a4-paper {
+  width: 794px;
+  min-height: 1123px;
+  background: #ffffff;
+  color: #111827;
+  padding: 76px 84px;
+  border-radius: 4px;
+  box-shadow: 0 14px 38px rgba(0, 0, 0, 0.28), 0 2px 6px rgba(0, 0, 0, 0.14);
+  position: relative;
+  font-family: 'Times New Roman', 'Tinos', Georgia, serif;
+  font-size: 12pt;
+  line-height: 1.5;
+}
+
+.paper-page-footer {
+  position: absolute;
+  bottom: 24px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  color: #94a3b8;
+  pointer-events: none;
+}
+
+/* ---------- 2. QUILL CONTENT INSIDE A4 ---------- */
+.ql-font-times { font-family: 'Times New Roman', 'Tinos', Georgia, serif; }
+.ql-font-arial { font-family: Arial, Helvetica, sans-serif; }
+.ql-font-georgia { font-family: 'Merriweather', Georgia, serif; }
+.ql-font-roboto { font-family: 'Roboto', 'Inter', sans-serif; }
+.ql-font-courier { font-family: 'Courier New', Courier, monospace; }
+
+.section-paper .ql-container.ql-snow {
+  border: none !important;
+  font-family: 'Times New Roman', 'Tinos', Georgia, serif;
+  font-size: 12pt;
+  color: #111827;
+}
+
+.section-paper .ql-editor {
+  padding: 0 !important;
+  min-height: 940px;
+  line-height: inherit;
+  color: #111827;
+}
+
+.proposal-quill-content[data-spacing="1.15"] .ql-editor { line-height: 1.15; }
+.proposal-quill-content[data-spacing="1.5"] .ql-editor { line-height: 1.5; }
+.proposal-quill-content[data-spacing="2"] .ql-editor { line-height: 2; }
+
+.section-paper .ql-editor h1,
+.preview-content h1 {
+  font-size: 16pt;
+  font-weight: 700;
+  text-align: center;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+  color: #111827;
+}
+
+.section-paper .ql-editor h2,
+.preview-content h2 {
+  font-size: 13.5pt;
+  font-weight: 700;
+  margin-top: 14px;
+  margin-bottom: 6px;
+  color: #111827;
+}
+
+.section-paper .ql-editor h3,
+.preview-content h3 {
+  font-size: 12pt;
+  font-weight: 700;
+  margin-top: 10px;
+  margin-bottom: 4px;
+  color: #111827;
+}
+
+.section-paper .ql-editor p,
+.preview-content p {
+  margin-bottom: 8px;
+}
+
+.section-paper .ql-editor ul,
+.preview-content ul {
+  list-style-type: disc;
+  padding-left: 24px;
+  margin-bottom: 8px;
+}
+
+.section-paper .ql-editor ol,
+.preview-content ol {
+  list-style-type: decimal;
+  padding-left: 24px;
+  margin-bottom: 8px;
+}
+
+.section-paper .ql-editor img,
+.preview-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+  margin: 10px auto;
+  display: block;
+}
+
+.section-paper .ql-editor table,
+.preview-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0;
+}
+
+.section-paper .ql-editor td,
+.section-paper .ql-editor th,
+.preview-content td,
+.preview-content th {
+  border: 1px solid #475569;
+  padding: 6px 10px;
+  min-width: 60px;
+}
+
+/* ---------- 3. COVER DEPAN & COVER BELAKANG ---------- */
+.cover-paper {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 68px 76px;
+  text-align: center;
+}
+
+.cover-meta-bar {
+  max-width: 794px;
+}
+
+/* Proportional A4 fit on 1280px–1579px laptops so Cover Preview + Input Panel fit side-by-side cleanly */
+@media (min-width: 1280px) and (max-width: 1579px) {
+  .cover-workspace-grid .cover-meta-bar {
+    max-width: 620px;
+  }
+
+  .cover-workspace-grid .cover-paper {
+    width: 620px;
+    min-height: 877px;
+    padding: 48px 54px;
+  }
+
+  .cover-workspace-grid .cover-frame {
+    min-height: 775px;
+    padding: 22px 26px;
+  }
+}
+
+.cover-frame {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  min-height: 970px;
+  padding: 28px 34px;
+}
+
+.cover-frame.border-single {
+  border: 2px solid #1e293b;
+}
+
+.cover-frame.border-double {
+  border: 4px double #1e293b;
+}
+
+.cover-frame.border-accent {
+  border: 3px solid var(--accent-primary);
+  box-shadow: inset 0 0 0 4px #ffffff, inset 0 0 0 6px var(--accent-soft);
+}
+
+.cover-accent-text {
+  color: var(--accent-strong);
+}
+
+.cover-panel-header {
+  background: var(--panel-header-bg);
+  color: #ffffff;
+}
+
+.cover-upload-btn {
+  background: var(--accent-primary);
+  color: #ffffff;
+}
+
+.cover-upload-btn:hover {
+  background: var(--accent-strong);
+}
+
+.cover-add-member-btn {
+  background: var(--accent-soft);
+  color: var(--accent-soft-text);
+}
+
+.cover-add-member-btn:hover {
+  filter: brightness(0.95);
+}
+
+/* ---------- 4. HALAMAN DAFTAR ISI (EDITABLE TOC) ---------- */
+.toc-paper {
+  font-family: 'Times New Roman', 'Tinos', Georgia, serif;
+}
+
+.toc-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 4px 6px;
+  border-radius: 6px;
+  transition: background-color 0.14s ease;
+}
+
+.toc-row:hover {
+  background: #f8fafc;
+}
+
+.toc-row.level-0 .toc-title-input,
+.toc-row.level-0 .toc-title-static {
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 12pt;
+}
+
+.toc-row.level-1 {
+  padding-left: 34px;
+}
+
+.toc-row.level-1 .toc-title-input,
+.toc-row.level-1 .toc-title-static {
+  font-weight: 400;
+  font-size: 11.5pt;
+}
+
+.toc-title-input {
+  display: inline-block;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid transparent;
+  color: #111827;
+  font-family: inherit;
+  min-width: 40px;
+  max-width: 78%;
+  padding: 1px 3px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  cursor: text;
+}
+
+.toc-title-input:empty::before {
+  content: attr(data-placeholder);
+  color: #94a3b8;
+  font-weight: 400;
+  text-transform: none;
+}
+
+.toc-title-input:focus {
+  outline: none;
+  border-bottom-color: var(--accent-primary);
+  background: #f1f5f9;
+  border-radius: 3px;
+}
+
+.toc-leader {
+  flex: 1;
+  min-width: 24px;
+  border-bottom: 1.5px dotted #475569;
+  transform: translateY(-4px);
+}
+
+.toc-page-input {
+  width: 44px;
+  text-align: right;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid transparent;
+  color: #111827;
+  font-family: inherit;
+  font-size: 12pt;
+  font-weight: 600;
+}
+
+.toc-page-input:focus {
+  outline: none;
+  border-bottom-color: var(--accent-primary);
+  background: #f1f5f9;
+}
+
+.toc-row-actions {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  opacity: 0;
+  transition: opacity 0.14s ease;
+  font-family: 'Inter', sans-serif;
+}
+
+.toc-row:hover .toc-row-actions,
+.toc-row:focus-within .toc-row-actions {
+  opacity: 1;
+}
+
+.toc-mini-btn {
+  width: 22px;
+  height: 22px;
+  border-radius: 5px;
+  font-size: 11px;
+  color: #475569;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.toc-mini-btn:hover {
+  background: #e2e8f0;
+  color: #0f172a;
+}

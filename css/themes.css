@@ -1,0 +1,126 @@
+/* ==========================================================================
+   MiniProposal — css/themes.css
+   Pengaturan 3 Warna Tema Full Background: Biru (blue), Hijau (green), Oranye (orange)
+   Semua komposisi warna teks sudah dioptimalkan agar kontras, tajam, dan mudah dibaca.
+   ========================================================================== */
+
+/* ---------- TEMA 1: BIRU FULL BACKGROUND (DEFAULT) ---------- */
+:root,
+html[data-theme="blue"] {
+  --bg-header: #1453b8;
+  --bg-header-deep: #0f3f8f;
+  --bg-sidebar: #185bc4;
+  --bg-canvas: #2563eb;
+  --bg-canvas-gradient: linear-gradient(160deg, #1d5fd1 0%, #2563eb 55%, #1e4fc2 100%);
+  --bg-ruler: #edf4ff;
+  --text-ruler: #1e3a8a;
+  --ruler-tick: #6085c9;
+
+  --text-on-theme: #ffffff;
+  --text-on-theme-muted: rgba(255, 255, 255, 0.88);
+  --border-on-theme: rgba(255, 255, 255, 0.22);
+  --hover-on-theme: rgba(255, 255, 255, 0.16);
+
+  --surface-pill: #f0f6ff;
+  --surface-pill-border: #c7dcfe;
+  --text-on-pill: #0f2547;
+  --pill-hover: #dbeafe;
+
+  --accent-primary: #1a5fd0;
+  --accent-strong: #124296;
+  --accent-soft: #dbeafe;
+  --accent-soft-text: #124296;
+
+  --tab-active-bg: #ffffff;
+  --tab-active-text: #124296;
+  --tab-rail: rgba(255, 255, 255, 0.35);
+  --tab-rail-active: #ffffff;
+
+  --cta-bg: #ffffff;
+  --cta-text: #124296;
+  --cta-hover: #e8f1ff;
+
+  --meta-bar-bg: rgba(11, 42, 99, 0.58);
+  --meta-bar-border: rgba(255, 255, 255, 0.25);
+  --panel-header-bg: #1453b8;
+}
+
+/* ---------- TEMA 2: HIJAU FULL BACKGROUND ---------- */
+html[data-theme="green"] {
+  --bg-header: #0f6b48;
+  --bg-header-deep: #0b5136;
+  --bg-sidebar: #127851;
+  --bg-canvas: #15803d;
+  --bg-canvas-gradient: linear-gradient(160deg, #10704b 0%, #168255 55%, #0f6342 100%);
+  --bg-ruler: #ecfdf5;
+  --text-ruler: #064e3b;
+  --ruler-tick: #529d7f;
+
+  --text-on-theme: #ffffff;
+  --text-on-theme-muted: rgba(255, 255, 255, 0.9);
+  --border-on-theme: rgba(255, 255, 255, 0.22);
+  --hover-on-theme: rgba(255, 255, 255, 0.16);
+
+  --surface-pill: #effdf6;
+  --surface-pill-border: #bbf7d0;
+  --text-on-pill: #052e16;
+  --pill-hover: #d1fae5;
+
+  --accent-primary: #127851;
+  --accent-strong: #0b5136;
+  --accent-soft: #d1fae5;
+  --accent-soft-text: #065f46;
+
+  --tab-active-bg: #ffffff;
+  --tab-active-text: #0b5136;
+  --tab-rail: rgba(255, 255, 255, 0.35);
+  --tab-rail-active: #ffffff;
+
+  --cta-bg: #ffffff;
+  --cta-text: #0b5136;
+  --cta-hover: #e6fcef;
+
+  --meta-bar-bg: rgba(6, 56, 37, 0.58);
+  --meta-bar-border: rgba(255, 255, 255, 0.25);
+  --panel-header-bg: #0f6b48;
+}
+
+/* ---------- TEMA 3: ORANYE FULL BACKGROUND ---------- */
+html[data-theme="orange"] {
+  --bg-header: #be3e0c;
+  --bg-header-deep: #962f07;
+  --bg-sidebar: #cc440e;
+  --bg-canvas: #dd5014;
+  --bg-canvas-gradient: linear-gradient(160deg, #c9430e 0%, #e05616 55%, #b83a0a 100%);
+  --bg-ruler: #fff7ed;
+  --text-ruler: #7c2d12;
+  --ruler-tick: #c97c54;
+
+  --text-on-theme: #ffffff;
+  --text-on-theme-muted: rgba(255, 255, 255, 0.92);
+  --border-on-theme: rgba(255, 255, 255, 0.24);
+  --hover-on-theme: rgba(255, 255, 255, 0.17);
+
+  --surface-pill: #fff8f1;
+  --surface-pill-border: #fed7aa;
+  --text-on-pill: #431407;
+  --pill-hover: #ffedd5;
+
+  --accent-primary: #c2410c;
+  --accent-strong: #9a3412;
+  --accent-soft: #ffedd5;
+  --accent-soft-text: #9a3412;
+
+  --tab-active-bg: #ffffff;
+  --tab-active-text: #9a3412;
+  --tab-rail: rgba(255, 255, 255, 0.38);
+  --tab-rail-active: #ffffff;
+
+  --cta-bg: #ffffff;
+  --cta-text: #9a3412;
+  --cta-hover: #fff1e6;
+
+  --meta-bar-bg: rgba(114, 34, 6, 0.58);
+  --meta-bar-border: rgba(255, 255, 255, 0.26);
+  --panel-header-bg: #be3e0c;
+}

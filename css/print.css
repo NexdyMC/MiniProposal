@@ -1,0 +1,89 @@
+/* ==========================================================================
+   MiniProposal — css/print.css
+   Pengaturan Mode Cetak / Export PDF A4 (@media print) dan Responsif Layar Kecil
+   ========================================================================== */
+
+/* ---------- 1. PRINT-ONLY & EXPORT PDF A4 ---------- */
+.print-only {
+  display: none;
+}
+
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+@media print {
+  html, body {
+    height: auto !important;
+    overflow: visible !important;
+    background: #ffffff !important;
+    color: #111827 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print,
+  #app-header,
+  #app-workspace,
+  #toast-container {
+    display: none !important;
+  }
+
+  #print-root.print-only {
+    display: block !important;
+  }
+
+  .print-page {
+    width: 210mm;
+    min-height: 297mm;
+    padding: 20mm 22mm;
+    margin: 0;
+    background: #ffffff !important;
+    color: #111827 !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    page-break-after: always;
+    break-after: page;
+    position: relative;
+    font-family: 'Times New Roman', 'Tinos', Georgia, serif;
+    font-size: 12pt;
+    line-height: 1.5;
+  }
+
+  .print-page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+
+  .print-page.cover-paper {
+    padding: 16mm 18mm;
+  }
+
+  .print-page .cover-frame {
+    min-height: 263mm;
+  }
+}
+
+/* ---------- 2. RESPONSIVE MOBILE / TABLET ---------- */
+@media (max-width: 900px) {
+  .left-sidebar {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    box-shadow: 6px 0 24px rgba(0, 0, 0, 0.3);
+  }
+
+  .a4-paper {
+    width: 100%;
+    min-width: 280px;
+    padding: 36px 24px;
+    min-height: 780px;
+  }
+
+  .cover-frame {
+    min-height: 720px;
+    padding: 20px 16px;
+  }
+}
